@@ -1,0 +1,11 @@
+/* Hero section background */
+.hero {
+  background: url('https://picsum.photos/1920/800?random=10') no-repeat center center/cover;
+  min-height: 80vh;
+}
+
+/* Make text more visible on background */
+.hero h1, 
+.hero p {
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
